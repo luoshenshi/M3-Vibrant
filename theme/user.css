@@ -348,12 +348,14 @@ svg {
   background-color: var(--spice-tab-active) !important;
 }
 
+/* (Fixes #8 - reported by @coosfoos) */
+
 /* FLOATING VOLUME SLIDER */
 .main-nowPlayingBar-volumeBar {
   position: relative !important;
 }
 
-.PRydOIAjJUGRdKm8piwY {
+.volume-bar {
   flex: 0 1 auto !important;
 }
 
@@ -361,12 +363,12 @@ svg {
   content: "" !important;
   position: absolute !important;
   left: 10px !important;
-  top: -10px !important;
+  top: -20px !important;
   width: 12px !important;
-  height: 38px !important;
+  height: 35px !important;
 }
 
-.volume-bar__slider-container {
+.GRePaldGFb3UeyjULrVd {
   position: fixed !important;
   background-color: var(--m3-surface-container-high) !important;
   backdrop-filter: blur(16px) saturate(160%) !important;
@@ -390,8 +392,8 @@ svg {
   z-index: 1000 !important;
 }
 
-.main-nowPlayingBar-volumeBar:hover .volume-bar__slider-container,
-.volume-bar__slider-container:hover {
+.main-nowPlayingBar-volumeBar:hover .GRePaldGFb3UeyjULrVd,
+.GRePaldGFb3UeyjULrVd:hover {
   opacity: 1;
   visibility: visible !important;
   pointer-events: auto !important;
@@ -405,6 +407,10 @@ svg {
 
 .volume-bar {
   margin: 0 !important;
+}
+
+#tippy-1{
+  top: -60px !important;
 }
 
 /* "PLAYING ON" CONNECT BAR */
@@ -439,7 +445,7 @@ svg {
 @media (max-width: 950px) {
   .main-nowPlayingBar-nowPlayingBar {
     padding: 0 16px !important;
-    grid-template-columns: 0.7fr 1.3fr 1fr !important;
+    grid-template-columns: 1fr 2fr 1fr !important;
     gap: 8px !important;
   }
 }
@@ -674,8 +680,6 @@ button[class*="filter"]:hover,
   filter: grayscale(1) brightness(0.8) !important;
 }
 
-
-
 .main-trackList-trackListRow {
   border-radius: var(--m3-radius-medium) !important;
   transition: background-color var(--m3-duration-short) ease !important;
@@ -876,7 +880,7 @@ button[class*="filter"]:hover,
   display: none;
 }
 
-/* Liked Songs Styling */ 
+/* Liked Songs Styling */
 
 .M7ECcaA17LC8UqL2GKVD {
   display: none !important;
@@ -928,4 +932,22 @@ button[class*="filter"]:hover,
 }
 .playlist-playlist-actionBarBackground-background {
   display: none !important;
+}
+
+/* Settings (Fixes #7 - reported by @brightified) */
+
+.x-settings-zoomContainer {
+  background-color: var(--spice-card) !important;
+}
+
+.x-settings-zoomRadioWrapper > .x-settings-zoomRadioWrapper {
+  background-color: var(--spice-card) !important;
+}
+
+.x-settings-equalizerSection {
+  background-color: var(--spice-card) !important;
+}
+
+.x-settings-equalizerWrapper > .x-settings-equalizerPanelWrapper > canvas {
+  filter: brightness(0) invert(1) !important;
 }
